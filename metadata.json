@@ -1,0 +1,6 @@
+{
+  "name": "FARMAA.AI — Smart Agriculture Platform",
+  "description": "Research-Grade AI Crop Disease Detection, Weather Intelligence, Subsidized Marketplace, Govt Schemes & Farm Accounting Ecosystem",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
